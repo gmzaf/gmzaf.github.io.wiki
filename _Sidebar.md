@@ -1,6 +1,6 @@
 # Index1
-* [Intro] (/)
-* [Page 2] (Page-2-demo)
+* [Intro](/)
+* [Page 2](Page-2-demo)
 * [Page 3](Page-3-demo-with-a-very-long-title,-which-will-probably-have-to-go-on-two-lines-in-the-sidebar)
 
 ## Index2 
