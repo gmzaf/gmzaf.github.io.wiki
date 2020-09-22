@@ -1,0 +1,14 @@
+Since we're building a custom sidebar, we want to test it with more page, hence the need for page 3. It also happens to have very long title.
+
+But how will table look here? Here is a test:
+
+<table>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+<tr><td>td1</td><td>td2</td><td>td3</td><td>td4</td><td>td5</td></tr>
+</table>
+
+Is there a table above?
