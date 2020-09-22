@@ -1,3 +1,5 @@
+This is the former Page 3 demo with a very long title, which will probably have to go on two lines in the sidebar
+
 Since we're building a custom sidebar, we want to test it with more page, hence the need for page 3. It also happens to have very long title.
 
 But how will table look here? Here is a test:
